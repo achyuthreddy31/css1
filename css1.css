@@ -1,0 +1,21 @@
+h1{
+    color:black;text-align: center;
+}
+h3{
+    color:green;
+}
+h4{
+    color: blue;
+}
+ol{
+    color:chocolate;
+}
+button{
+    color:rgb(255, 115, 0);
+}
+input {
+    color:fuchsia;
+}
+body{
+    background-color:darkgray;
+}
